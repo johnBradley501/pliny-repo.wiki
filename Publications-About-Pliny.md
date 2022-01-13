@@ -1,0 +1,15 @@
+The following articles and posters are available that explain more about Pliny:
+
+* Bradley, John (2006). "[A Response to the B2C 'Cultural Hegemony' in Humanities Computing : Pliny](https://doi.org/10.17613/s9va-bv48)". Peer reviewed poster for Digital Humanities Conference 2006. Paris: Sorbonne. (winner of first prize for best poster at DH 2006: Paris).
+* Bradley, John (2007). "[Pliny: Making a contribution; Modularity, Integration and Collaboration between Tools in Pliny](https://doi.org/10.17613/d7ha-r051)". Peer reviewed poster for Digital Humanities Conference 2007. Urbana-Champaign: University of Illinois.
+* Bradley, John (2008). "[Pliny: A model for digital support of scholarship](https://journals.tdl.org/jodi/index.php/jodi/article/view/209)". In Journal of Digital Information (JoDI). Texas A&M University. Vol 9, No 1 (formally No 26).
+* Bradley, John (2008a). "[Thinking about Interpretation: Pliny and Scholarship in the Humanities](https://doi.org/10.1093/llc/fqn021)". In Literary and Linguistic Computing Vol. 23 No, 3, 2008, pp. 263-79. doi: 10.1093/llc/fqn021. A preprint version is here.
+* Bradley, John (2008). "Playing together: modular tools and Pliny". draft of paper, given at DH 2008 (University of Oulu, Finland), June 2008.
+* John Bradley (2008). "Pliny - A Tool for the Digital Humanities". Interview Podcast with Gerry Bayne as interviewer. In Educause Connect. December 2008.
+* Bradley, John (2009). "[Can Pliny be one of the muses?](https://doi.org/10.17613/4q71-2t42)". Peer reviewed poster for Digital Humanities Conference 2009. University of Maryland.
+* Bradley, John (2010). _[Pliny: Four Perspectives](https://doi.org/10.17613/rtrm-w477)_. Presentation given in the University Illinois GSLIS "Metadata roundtable", 21 July, 2010.
+* Bradley, John and Timothy Hill (2011). _[When WordHoard met Pliny: breaking down of interaction silos between applications](https://doi.org/10.17613/4ys8-c618)_. Peer reviewed poster for Digital Humanities Conference 2011, Stanford University, June 19-22, 2011.
+* Bradley, John and Michele Pasin (2012). _[Annotation and Ontology in most Humanities research: accommodating a more informal interpretation context](https://doi.org/10.17613/gnqw-rn72)_. Abstract of paper given at the NeDiMaH workshop, DH2012, Hamburg, July 2012.
+* Bradley, John (2012). "[Towards a Richer Sense of Digital Annotation](http://www.digitalhumanities.org/dhq/vol/6/2/000121/000121.html): Moving Beyond a 'Media' Orientation of the Annotation of Digital Objects". Digital Humanities Quarterly 2012: 6.2
+* Bradley, John and Michele Pasin (2013). "[Fitting Personal Interpretations with the Semantic Web](https://doi.org/10.17613/fnn1-nn61)". Presentation sides and notes for paper given at DH2013, University of Nebraska, 18 July, 2013.
+* Bradley, John and Michele Pasin (2017). [Fitting Personal Interpretations with the Semantic Web](http://www.digitalhumanities.org/dhq/vol/11/1/000279/000279.html): lessons learned from Pliny. Published in Digital Humanities Quarterly, vol 2017.11.1. Derived in part from DH2013 paper, above.
