@@ -30,3 +30,4 @@ The intent in Pliny was to support the three phases of traditional scholarly res
 
 You can see these three phases represented pictorially here:
 
+![Three phase of scholarship figure](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig01.gif)
