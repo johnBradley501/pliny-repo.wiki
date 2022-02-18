@@ -31,3 +31,24 @@ The intent in Pliny was to support the three phases of traditional scholarly res
 You can see these three phases represented pictorially here:
 
 ![Three phase of scholarship figure](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig01.gif)
+
+## Pliny and Phase 1: Reading and Annotation 
+_Pliny_ provided personal annotation mechanisms that are able to be attached in a standoff fashion to established public and private digital resources: web sites, images, text (most richly as PDF). It could also be used to record notes that arose from the reading of non-digital (print) material. Furthermore _Pliny_ could be extended to support annotation of other digital media not currently supported such as TEI/XML or digital video or audio -- indeed, _Pliny_ was coded in such a way to facilitate this kind of extension as much as possible. See some discussion about the significance of this in Bradley ????.
+
+Pliny was deliberatively created in such as way so that it would not be tied to the facilities of any particular web site or digital resource. Users can annotate broadly across any number of digital resources containing materials of the kind mentioned above, and in this way begin the process of knitting together a broad range of seemingly disparate digital and non digital objects into a single personal connection. Furthermore, because of its base within Eclipse, Pliny’s annotation mechanisms could be integrated into other independently developed tools also running under the Eclipse platform. Indeed, the Pliny project explored how this would work by adding Pliny annotation support to resources as varied as Google Maps, WordHoard, and WikiData.
+
+Out of the box, the range of resource types Pliny supported are shown here: 
+
+![What Pliny supports out of the box](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig02.gif)
+
+## Examples of Pliny Annotation
+
+Here are two examples of annotation within Pliny:
+
+* In this first example two notes have been attached to a page from the Old Bailey website. Any time you revisit the same web page the same notes will appear, and you can change or add to them any time you like.
+
+![Old Bailey Website in Pliny](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig03.png)
+
+* Here is an example of some annotations added to a page in a PDF document. Similar facilities are available to add annotations to images. 
+
+![Annotating a PDF document](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig04.png)
