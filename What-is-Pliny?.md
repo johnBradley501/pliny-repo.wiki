@@ -32,7 +32,7 @@ You can see these three phases represented pictorially here:
 
 ![Three phase of scholarship figure](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig01.gif)
 
-## Pliny and Phase 1: Reading and Annotation 
+## _Pliny_ and Phase 1: Reading and Annotation 
 _Pliny_ provided personal annotation mechanisms that are able to be attached in a standoff fashion to established public and private digital resources: web sites, images, text (most richly as PDF). It could also be used to record notes that arose from the reading of non-digital (print) material. Furthermore _Pliny_ could be extended to support annotation of other digital media not currently supported such as TEI/XML or digital video or audio -- indeed, _Pliny_ was coded in such a way to facilitate this kind of extension as much as possible. See some discussion about the significance of this in Bradley ????.
 
 Pliny was deliberatively created in such as way so that it would not be tied to the facilities of any particular web site or digital resource. Users can annotate broadly across any number of digital resources containing materials of the kind mentioned above, and in this way begin the process of knitting together a broad range of seemingly disparate digital and non digital objects into a single personal connection. Furthermore, because of its base within Eclipse, Pliny’s annotation mechanisms could be integrated into other independently developed tools also running under the Eclipse platform. Indeed, the Pliny project explored how this would work by adding Pliny annotation support to resources as varied as Google Maps, WordHoard, and WikiData.
@@ -41,7 +41,7 @@ Out of the box, the range of resource types Pliny supported are shown here:
 
 ![What Pliny supports out of the box](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig02.gif)
 
-## Examples of Pliny Annotation
+### Examples of Pliny Annotation
 
 Here are two examples of annotation within Pliny:
 
@@ -52,3 +52,29 @@ Here are two examples of annotation within Pliny:
 * Here is an example of some annotations added to a page in a PDF document. Similar facilities are available to add annotations to images. 
 
 ![Annotating a PDF document](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig04.png)
+
+
+### Exploring Pliny with other data types
+
+We’ve seen the conventional data forms that Pliny supported out of the box.  However, as part of the project we explored how other kinds of data could be incorporated into Pliny, and thought a little about what significance including them might have.  To this end we developed prototype annotation tools for Google Maps, for Version 1 of the Victoria and Albert Museum’s [VAM Collections data format](https://developers.vam.ac.uk/guide/v2/welcome.html), for Northwestern University’s WordHoard application, and for RDF data from sites like WikiData – plus several others. See [Bradley 2008b](https://hcommons.org/deposits/item/hc:44199/), [Bradley 2021](http://www.digitalhumanities.org/dhq/vol/6/2/000121/000121.html) and [Bradley and Pasin 2017](http://www.digitalhumanities.org/dhq/vol/11/1/000279/000279.html) for more information.
+
+Here is one screenshot of the Pliny/Wordhoard integration:
+
+![Pliny and Wordhoard integration](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig07.png)
+
+.. and a view of the prototype RDF display that shows RDF data from DBPedia represented graphically, with integrated Pliny notes.
+
+![Pliny annotating RDF](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig08.png)
+
+## _Pliny_ and Phase 2: Developing an Interpretation
+
+_Pliny_ went beyond supporting annotation of a range of resources. It also helped its user develop an organisational structure for his/her notes that facilitates their interpretation. A _Pliny_ user could organise his/her note collections using several different paradigms in combination: (i) 2D surface, (ii) Hierarchical (nesting), (iii) Linking and Reference and (iv) Classification. You can see these techniques working in the following screenshot of a _Pliny_ object that a user might create:
+
+![Developing an Interpretation in Pliny](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig05.png)
+
+A use of 2D space for layout and the availability of nesting of materials (for grouping together) supports a kind of visualisation of the materials to enhance the user's ability to see and develop categories and their associations.
+
+The relationship between notes and the concepts they represent was not necessarily hierarchical. Here, _Pliny_’s containment view shows us that the note “uses of space for study” appears in two containing notes – “Pliny: What’s it for?” and “Strategies for managing notes”. Similarly, “Cartesian sense of space” appears in two containers:
+
+
+![Pliny's containment view](https://github.com/johnBradley501/pliny-repo/blob/master/figures/fig06.gif)
