@@ -30,3 +30,5 @@ What is the difference between building applications as plugins in the Eclipse m
 The Pliny/WordHoard project first extended the Pliny standalone software so that it incorporated the Eclipse-provided mechanisms to allow new components to be imported.  Then, the WordHoard code was packaged up as a "feature" with associated plugins that could be imported using this mechanism.  When this was done, Pliny showed a new menu item which opened WordHoard's startup "Table of Contents" screen.  From there, the user could use WordHoard and take advantage of Pliny's notetaking tools at the same time.  In the code we implemented a number of different WordHoard displays, but the screenshot below shows one of them to give the idea:
 
 ![Pliny and WordHoard together](https://github.com/johnBradley501/pliny-repo/raw/master/figures/fig07.png)
+
+Further information about the Pliny/WordHoard integration can be found at [Bradley and Hill 2011](https://hcommons.org/deposits/item/hc:44061/), and [Bradley 2012](http://www.digitalhumanities.org/dhq/vol/6/2/000121/000121.html).
