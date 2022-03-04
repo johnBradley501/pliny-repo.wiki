@@ -1,5 +1,3 @@
-# What is _Pliny_?
-
 It should first be stated that in spite of who the author is, Pliny is not another TACT-like text analysis tool, or a digital resource like the _Peoples of Medieval Scotland_ – examples of two digital humanities projects in which the author of Pliny contributed in the other “side” of his digital humanities professional life.
 
 Instead, the _Pliny_ project has been an undertaking to see how digital technology might be able to affect various aspects of traditional humanities scholarship: primarily notetaking and the subsequent use of notes in the work of scholarly interpretation.  As a significant part of this project a piece of software was created also called _Pliny_.
