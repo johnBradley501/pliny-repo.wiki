@@ -1,4 +1,4 @@
-The following articles and posters are available that explain more about Pliny:
+The following articles, presentations and posters are available that explain more about Pliny:
 
 * Bradley, John (2006). "[A Response to the B2C 'Cultural Hegemony' in Humanities Computing : Pliny](https://doi.org/10.17613/s9va-bv48)". Peer reviewed poster for Digital Humanities Conference 2006. Paris: Sorbonne. (winner of first prize for best poster at DH 2006: Paris).
 * Bradley, John (2007). "[Pliny: Making a contribution; Modularity, Integration and Collaboration between Tools in Pliny](https://doi.org/10.17613/d7ha-r051)". Peer reviewed poster for Digital Humanities Conference 2007. Urbana-Champaign: University of Illinois.
